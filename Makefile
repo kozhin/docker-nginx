@@ -2,7 +2,7 @@
 # Automation tasks with Makefile
 #
 REPO = ghcr.io/kozhin
-VERSION = 1.30.4
+VERSION = 1.30.9
 
 #
 # BUILD actions
